@@ -31,6 +31,52 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+~~~
+class Details:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def getName(self):
+        return self.name
+    def getAge(self):
+        return self.age
+class Employee(Details):
+    def __init__(self, name, age, employee_id, department):
+        super().__init__(name, age)
+        self.employee_id = employee_id
+        self.department = department
+    def getEmployeeDetails(self):
+        print("Employee Name:", self.getName())
+        print("Employee Age:", self.getAge())
+        print("Employee ID:", self.employee_id)
+        print("Department:", self.department)
+class Patient(Details):
+    def __init__(self, name, age, patient_id, disease):
+        super().__init__(name, age)
+        self.patient_id = patient_id
+        self.disease = disease
+    def getPatientDetails(self):
+        print("Patient Name:", self.getName())
+        print("Patient Age:", self.getAge())
+        print("Patient ID:", self.patient_id)
+        print("Disease:", self.disease)
+name = input()
+age = int(input())
+employee_id = input()
+department = input()
+e = Employee(name, age, employee_id, department)
+name = input()
+age = int(input())
+patient_id = input()
+disease = input()
+p = Patient(name, age, patient_id, disease)
+print("Employee Details:")
+e.getEmployeeDetails()
+print("Patient Details:")
+p.getPatientDetails()
+~~~
 ## Sample Output
+<img width="548" height="426" alt="image" src="https://github.com/user-attachments/assets/be54a88f-3ad3-4c1e-b0be-ad6231c740e5" />
 
+## Result 
+Thus the Given Program is Successfully Done
